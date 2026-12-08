@@ -17,7 +17,7 @@ Pick publishers whose readers would benefit from the destination page. Read rece
 
 | Prospect | Relevant page or section | Destination URL | Status | Live referring URL | Link attribute | Last checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Example publisher | Resource roundup | `https://example.com/guide` | Not contacted | — | — | — |
+| Example publisher | Resource roundup | [https://viewssync.com/](https://viewssync.com/) | Not contacted | — | — | — |
 
 Suggested statuses: researched, contacted, replied, placement pending, live, lost. Mark a link live only after opening the referring page and confirming that it points to the intended destination. When a link changes, record the new destination and the date instead of deleting the earlier observation.
 
